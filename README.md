@@ -25,6 +25,28 @@
 > Kho lưu trữ này **chỉ dùng để phân phối bộ cài đặt** (không chứa mã nguồn).  
 > Vui lòng bấm nút **[Tải CertMaster v7.0.0 từ Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)** ở trên để tải file cài đặt `CertMaster_7.0.0_x64-setup.exe`.
 
+## Hình ảnh phần mềm
+
+### Trang chủ & danh sách môn học
+![Trang chủ CertMaster](screenshots/01-trang-chu.png)
+
+### Giao diện làm bài tự chia đôi màn hình (Office phía trên, đề bài phía dưới)
+![Giao diện làm bài chia đôi màn hình](screenshots/02-lam-bai-chia-doi.jpg)
+
+### Dịch song ngữ Anh – Việt offline ngay trong phần mềm
+![Song ngữ offline](screenshots/03-song-ngu-offline.png)
+
+<table>
+  <tr>
+    <td align="center"><b>Hướng dẫn chi tiết từng bước</b></td>
+    <td align="center"><b>Kết quả nộp bài theo từng project</b></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/04-huong-dan-chi-tiet.png" alt="Hướng dẫn chi tiết" width="100%" /></td>
+    <td><img src="screenshots/05-ket-qua-nop-bai.png" alt="Kết quả nộp bài" width="100%" /></td>
+  </tr>
+</table>
+
 ## Hướng dẫn cài đặt
 
 1. Truy cập **[Trang Releases mới nhất](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)**.
