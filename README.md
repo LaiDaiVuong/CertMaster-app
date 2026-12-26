@@ -1,0 +1,79 @@
+<div align="center">
+
+# CertMaster — Gói Cài Đặt Chính Thức
+
+**Phần mềm ôn luyện và thi thử MOS (Microsoft Office Specialist)**  
+*Phiên bản hiện tại: **v7.0.0** · Windows 10 / 11 (64-bit)*
+
+<br />
+
+<a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/latest">
+  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.0.0-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải CertMaster v7.0.0 từ Releases" height="44" />
+</a>
+
+<br /><br />
+
+[![Latest Release](https://img.shields.io/github/v/release/LaiDaiVuong/CertMaster-app?style=flat-square&label=Phiên_bản&color=16A34A)](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/LaiDaiVuong/CertMaster-app/total?style=flat-square&label=Lượt_tải&color=0EA5E9)](https://github.com/LaiDaiVuong/CertMaster-app/releases)
+[![Platform](https://img.shields.io/badge/Hệ_điều_hành-Windows_10%2F11_(x64)-0078D6?style=flat-square&logo=windows&logoColor=white)](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)
+
+</div>
+
+---
+
+> [!IMPORTANT]
+> Kho lưu trữ này **chỉ dùng để phân phối bộ cài đặt** (không chứa mã nguồn).  
+> Vui lòng bấm nút **[Tải CertMaster v7.0.0 từ Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)** ở trên để tải file cài đặt `CertMaster_7.0.0_x64-setup.exe`.
+
+## Hướng dẫn cài đặt
+
+1. Truy cập **[Trang Releases mới nhất](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)**.
+2. Tại mục **Assets**, tải file **`CertMaster_7.0.0_x64-setup.exe`** (~628 MB).
+3. Chạy file cài đặt bằng quyền **Administrator** (chế độ cài cho toàn bộ máy).
+4. Bộ cài sẽ tự động:
+   - Cài đặt ứng dụng **CertMaster** và tạo biểu tượng ngoài màn hình Desktop / Start Menu.
+   - Sao chép tài nguyên thực hành vào **`C:\CertMaster`**.
+   - Đồng bộ các thư mục tài nguyên vào thư mục chuẩn của người dùng hiện tại (`Documents`, `Pictures`, `Videos`, `3D Objects`).
+5. Mở **CertMaster** và đăng nhập bằng tài khoản học viên được cấp để bắt đầu luyện thi.
+
+## Yêu cầu hệ thống
+
+- **Hệ điều hành:** Windows 10 hoặc Windows 11 (64-bit)
+- **Phần mềm bắt buộc:** Microsoft Office 2019 hoặc Microsoft 365 (Word, Excel, PowerPoint)
+- **Runtime:** Microsoft Edge WebView2 Runtime (thường đã có sẵn trên Windows 10/11)
+- **Dung lượng ổ đĩa trống:** Tối thiểu **2 GB** (để chứa bộ cài, dữ liệu bài thi và tài nguyên thực hành)
+
+## Các môn thi được hỗ trợ
+
+| Nhóm chứng chỉ | Môn học |
+| :--- | :--- |
+| **MOS Specialist 2019** | Word 2019 · Excel 2019 · PowerPoint 2019 |
+| **MOS Specialist 365** | Word 365 · Excel 365 · PowerPoint 365 |
+| **MOS Expert 2019** | Word Expert 2019 · Excel Expert 2019 |
+| **MOS Expert 365** | Excel Expert 365 |
+
+## Có gì mới ở phiên bản v7.0.0?
+
+- **Nâng cấp bộ chấm điểm MOS Specialist 2019**:
+  - Hỗ trợ giải mã và mở rộng **shared formula** cho toàn bộ các môn Excel (2019, 365, Expert, Expert 365).
+  - Xử lý tên sheet có khoảng trắng thừa (`'Attractive Locations '`, `'Customers '`, `'Purchase '`) và lỗi chính tả tên sheet (`'Oders'`).
+  - Sửa hàng loạt lỗi chấm sai/false-positive ở **Word 2019**, **Excel 2019**, **PowerPoint 2019** (xuất PDF, thứ tự hiệu ứng animation, kích thước 3D model theo inch/cm, thứ tự Z-order, thứ tự slide thực tế, `<p:grpSp>`).
+- **Nâng cấp bộ chấm điểm các môn 365 & Expert**:
+  - Hoàn thiện 4 câu chấm đồ họa/Z-order trước đây luôn `false` trong **PowerPoint 365**.
+  - Siết chặt các kiểm tra false-positive trong **Word Expert 2019** và **Excel Expert 2019**.
+- **Giao diện & trải nghiệm**:
+  - Hỗ trợ song ngữ **Tiếng Việt / English** offline (không cần Internet để dịch câu hỏi).
+  - Giao diện chọn đề thi dạng thẻ rộng 1 đề/hàng, tự chia đôi màn hình làm bài (Office phía trên, đề bài phía dưới).
+  - Thanh công cụ cố định kích thước nút, đồng hồ ở giữa, popup thông báo & xác nhận thoát đóng kèm đề đang mở.
+  - Đóng gói dữ liệu đề thi mã hóa `certdata.pak` (ẩn/hệ thống), không làm hỏng file đề gốc.
+  - Dọn sạch 17 file tạm/lock và sửa lỗi chính tả hướng dẫn.
+
+## Lưu ý bảo mật & xử lý lỗi thường gặp
+
+- Nếu Windows SmartScreen hiển thị cảnh báo *Windows protected your PC*, chọn **More info → Run anyway** (do bộ cài chưa ký chứng thư EV).
+- Khi đang làm bài thi, hãy **lưu file trong Word/Excel/PowerPoint (`Ctrl + S`)** trước khi bấm **Kiểm tra** hoặc **Nộp bài**.
+- Một số bài **Word Expert / Excel Expert** liên quan đến tùy chọn ứng dụng (ngôn ngữ chỉnh sửa Albanian, thiết lập macro) đọc từ Windows Registry của tài khoản hiện tại.
+
+## Tác giả
+
+**Lại Đại Vương** — [https://github.com/LaiDaiVuong](https://github.com/LaiDaiVuong)
