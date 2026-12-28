@@ -7,8 +7,8 @@
 
 <br />
 
-<a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/latest">
-  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.3.0-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải CertMaster v7.3.0 từ Releases" height="44" />
+<a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.3.0/CertMaster_7.3.0_x64-setup.exe">
+  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.3.0-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải trực tiếp CertMaster v7.3.0" height="44" />
 </a>
 
 <br /><br />
@@ -23,7 +23,7 @@
 
 > [!IMPORTANT]
 > Kho lưu trữ này **chỉ dùng để phân phối bộ cài đặt** (không chứa mã nguồn).  
-> Vui lòng bấm nút **[Tải CertMaster v7.3.0 từ Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)** ở trên để tải file cài đặt `CertMaster_7.3.0_x64-setup.exe`.
+> Vui lòng bấm nút **[Tải trực tiếp CertMaster_7.3.0_x64-setup.exe](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.3.0/CertMaster_7.3.0_x64-setup.exe)** ở trên (hoặc xem [trang Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)).
 
 ## Hình ảnh phần mềm
 
@@ -49,14 +49,13 @@
 
 ## Hướng dẫn cài đặt
 
-1. Truy cập **[Trang Releases mới nhất](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)**.
-2. Tại mục **Assets**, tải file **`CertMaster_7.3.0_x64-setup.exe`** (~628 MB).
-3. Chạy file cài đặt bằng quyền **Administrator** (chế độ cài cho toàn bộ máy).
-4. Bộ cài sẽ tự động:
+1. Bấm nút tải trực tiếp ở trên hoặc tải file **[`CertMaster_7.3.0_x64-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.3.0/CertMaster_7.3.0_x64-setup.exe)** (~628 MB).
+2. Chạy file cài đặt bằng quyền **Administrator** (chế độ cài cho toàn bộ máy).
+3. Bộ cài sẽ tự động:
    - Cài đặt ứng dụng **CertMaster** và tạo biểu tượng ngoài màn hình Desktop / Start Menu.
    - Sao chép tài nguyên thực hành vào **`C:\CertMaster`**.
    - Đồng bộ các thư mục tài nguyên vào thư mục chuẩn của người dùng hiện tại (`Documents`, `Pictures`, `Videos`, `3D Objects`).
-5. Mở **CertMaster** và đăng nhập bằng tài khoản học viên được cấp để bắt đầu luyện thi.
+4. Mở **CertMaster** và đăng nhập bằng tài khoản học viên được cấp để bắt đầu luyện thi.
 
 ## Yêu cầu hệ thống
 
