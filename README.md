@@ -3,12 +3,12 @@
 # CertMaster — Gói Cài Đặt Chính Thức
 
 **Phần mềm ôn luyện và thi thử MOS (Microsoft Office Specialist)**  
-*Phiên bản hiện tại: **v7.3.0** · Windows 10 / 11 (64-bit)*
+*Phiên bản hiện tại: **v7.3.1** · Windows 10 / 11 (64-bit)*
 
 <br />
 
-<a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.3.0/CertMaster_7.3.0_x64-setup.exe">
-  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.3.0-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải trực tiếp CertMaster v7.3.0" height="44" />
+<a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.3.1/CertMaster_7.3.1_x64-setup.exe">
+  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.3.1-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải trực tiếp CertMaster v7.3.1" height="44" />
 </a>
 
 <br /><br />
@@ -23,12 +23,15 @@
 
 > [!IMPORTANT]
 > Kho lưu trữ này **chỉ dùng để phân phối bộ cài đặt** (không chứa mã nguồn).  
-> Vui lòng bấm nút **[Tải trực tiếp CertMaster_7.3.0_x64-setup.exe](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.3.0/CertMaster_7.3.0_x64-setup.exe)** ở trên (hoặc xem [trang Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)).
+> Vui lòng bấm nút **[Tải trực tiếp CertMaster_7.3.1_x64-setup.exe](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.3.1/CertMaster_7.3.1_x64-setup.exe)** ở trên (hoặc xem [trang Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)).
 
 ## Hình ảnh phần mềm
 
 ### Trang chủ & danh sách môn học
 ![Trang chủ CertMaster](screenshots/01-trang-chu.png)
+
+### Giao diện chọn đề thi (Ngôn ngữ đề thi & Chế độ làm bài)
+![Popup chọn đề thi](screenshots/06-chon-de-thi.png)
 
 ### Giao diện làm bài tự chia đôi màn hình (Office phía trên, đề bài phía dưới)
 ![Giao diện làm bài chia đôi màn hình](screenshots/02-lam-bai-chia-doi.jpg)
@@ -49,7 +52,7 @@
 
 ## Hướng dẫn cài đặt
 
-1. Bấm nút tải trực tiếp ở trên hoặc tải file **[`CertMaster_7.3.0_x64-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.3.0/CertMaster_7.3.0_x64-setup.exe)** (~628 MB).
+1. Bấm nút tải trực tiếp ở trên hoặc tải file **[`CertMaster_7.3.1_x64-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.3.1/CertMaster_7.3.1_x64-setup.exe)** (~628 MB).
 2. Chạy file cài đặt bằng quyền **Administrator** (chế độ cài cho toàn bộ máy).
 3. Bộ cài sẽ tự động:
    - Cài đặt ứng dụng **CertMaster** và tạo biểu tượng ngoài màn hình Desktop / Start Menu.
@@ -73,7 +76,16 @@
 | **MOS Expert 2019** | Word Expert 2019 · Excel Expert 2019 |
 | **MOS Expert 365** | Excel Expert 365 |
 
-## Có gì mới ở phiên bản v7.3.0?
+## Có gì mới ở phiên bản v7.3.1?
+
+- **Sửa lỗi thanh tiến độ tải khi tự động cập nhật**:
+  - Bổ sung quyền ACL trong `capabilities/default.json` cho cửa sổ `updater`, `dashboard`, `notifications`, `app-dialog` cùng quyền `core:event:default`.
+  - Truyền `asset_size`, phát sự kiện tải `0%` ngay khi nhận HTTP header và bổ sung fallback đồng bộ tiến độ để luôn hiển thị mượt **`MB / MB`**, **`%`** và thanh tiến độ khi tải bản cập nhật.
+- **Tinh gọn bảng quản trị Admin**: Giảm padding, rút gọn tiêu đề cột & hiển thị ngày/giờ 2 dòng gọn gàng để toàn bộ 8 cột (bao gồm **ĐN gần nhất**) hiển thị đầy đủ, không bị cắt mép phải.
+- **Gọn nút Đăng ký ở màn hình Đăng nhập**: Bỏ chữ `(dùng thử 15 ngày)` trên nút chuyển sang đăng ký.
+- **Cập nhật ảnh giao diện mới** trên README (popup chọn đề thi và giao diện làm bài chia đôi màn hình).
+
+## Các phiên bản trước (v7.3.0)
 
 - **Đăng ký tài khoản trực tiếp tại màn hình Đăng nhập**:
   - Bắt buộc nhập Tên đăng nhập, Email và Mật khẩu (kèm Họ tên tùy chọn).
