@@ -3,12 +3,12 @@
 # CertMaster — Gói Cài Đặt Chính Thức
 
 **Phần mềm ôn luyện và thi thử MOS (Microsoft Office Specialist)**  
-*Phiên bản hiện tại: **v7.2.0** · Windows 10 / 11 (64-bit)*
+*Phiên bản hiện tại: **v7.2.1** · Windows 10 / 11 (64-bit)*
 
 <br />
 
 <a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/latest">
-  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.2.0-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải CertMaster v7.2.0 từ Releases" height="44" />
+  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.2.1-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải CertMaster v7.2.1 từ Releases" height="44" />
 </a>
 
 <br /><br />
@@ -23,7 +23,7 @@
 
 > [!IMPORTANT]
 > Kho lưu trữ này **chỉ dùng để phân phối bộ cài đặt** (không chứa mã nguồn).  
-> Vui lòng bấm nút **[Tải CertMaster v7.2.0 từ Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)** ở trên để tải file cài đặt `CertMaster_7.2.0_x64-setup.exe`.
+> Vui lòng bấm nút **[Tải CertMaster v7.2.1 từ Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)** ở trên để tải file cài đặt `CertMaster_7.2.1_x64-setup.exe`.
 
 ## Hình ảnh phần mềm
 
@@ -50,7 +50,7 @@
 ## Hướng dẫn cài đặt
 
 1. Truy cập **[Trang Releases mới nhất](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)**.
-2. Tại mục **Assets**, tải file **`CertMaster_7.2.0_x64-setup.exe`** (~628 MB).
+2. Tại mục **Assets**, tải file **`CertMaster_7.2.1_x64-setup.exe`** (~628 MB).
 3. Chạy file cài đặt bằng quyền **Administrator** (chế độ cài cho toàn bộ máy).
 4. Bộ cài sẽ tự động:
    - Cài đặt ứng dụng **CertMaster** và tạo biểu tượng ngoài màn hình Desktop / Start Menu.
@@ -74,7 +74,14 @@
 | **MOS Expert 2019** | Word Expert 2019 · Excel Expert 2019 |
 | **MOS Expert 365** | Excel Expert 365 |
 
-## Có gì mới ở phiên bản v7.2.0?
+## Có gì mới ở phiên bản v7.2.1?
+
+- Tăng chiều rộng mặc định cửa sổ chính (`1120 × 680`, khung nội dung `max-w-5xl`).
+- Nút **Cài đặt** chỉ để icon bánh răng gọn gàng trên cả Trang chủ và Giao diện làm bài.
+- Giới hạn chiều cao menu **Cài đặt** và cho phép cuộn chuột mượt mà khi cửa sổ làm bài thấp.
+- Popup chọn đề hiển thị **droplist Ngôn ngữ đề thi** (mặc định `English`) lên trên, **Chế độ làm bài** (`Luyện tập` / `Thi thử`) bên dưới.
+
+## Các phiên bản trước (v7.2.0)
 
 - **Popup chọn chế độ & ngôn ngữ khi chọn đề thi**: Danh sách đề gọn gàng 1 đề/hàng, bấm vào đề mở popup căn giữa hỏi chế độ (`Luyện tập` / `Thi thử`) và ngôn ngữ đề thi (`English` / `Tiếng Việt`).
 - **Gộp nút Tiện ích + Ngôn ngữ thành nút Cài đặt (bánh răng)**: Thống nhất trên cả Trang chủ và Giao diện làm bài, tích hợp chọn nhanh `Tiếng Việt` / `English` ngay đầu menu.
