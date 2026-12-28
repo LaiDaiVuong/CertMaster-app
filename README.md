@@ -3,12 +3,12 @@
 # CertMaster — Gói Cài Đặt Chính Thức
 
 **Phần mềm ôn luyện và thi thử MOS (Microsoft Office Specialist)**  
-*Phiên bản hiện tại: **v7.0.0** · Windows 10 / 11 (64-bit)*
+*Phiên bản hiện tại: **v7.1.0** · Windows 10 / 11 (64-bit)*
 
 <br />
 
 <a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/latest">
-  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.0.0-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải CertMaster v7.0.0 từ Releases" height="44" />
+  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.1.0-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải CertMaster v7.1.0 từ Releases" height="44" />
 </a>
 
 <br /><br />
@@ -23,7 +23,7 @@
 
 > [!IMPORTANT]
 > Kho lưu trữ này **chỉ dùng để phân phối bộ cài đặt** (không chứa mã nguồn).  
-> Vui lòng bấm nút **[Tải CertMaster v7.0.0 từ Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)** ở trên để tải file cài đặt `CertMaster_7.0.0_x64-setup.exe`.
+> Vui lòng bấm nút **[Tải CertMaster v7.1.0 từ Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)** ở trên để tải file cài đặt `CertMaster_7.1.0_x64-setup.exe`.
 
 ## Hình ảnh phần mềm
 
@@ -50,7 +50,7 @@
 ## Hướng dẫn cài đặt
 
 1. Truy cập **[Trang Releases mới nhất](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)**.
-2. Tại mục **Assets**, tải file **`CertMaster_7.0.0_x64-setup.exe`** (~628 MB).
+2. Tại mục **Assets**, tải file **`CertMaster_7.1.0_x64-setup.exe`** (~628 MB).
 3. Chạy file cài đặt bằng quyền **Administrator** (chế độ cài cho toàn bộ máy).
 4. Bộ cài sẽ tự động:
    - Cài đặt ứng dụng **CertMaster** và tạo biểu tượng ngoài màn hình Desktop / Start Menu.
@@ -74,7 +74,14 @@
 | **MOS Expert 2019** | Word Expert 2019 · Excel Expert 2019 |
 | **MOS Expert 365** | Excel Expert 365 |
 
-## Có gì mới ở phiên bản v7.0.0?
+## Có gì mới ở phiên bản v7.1.0?
+
+- **Tự động cập nhật trực tiếp từ GitHub Releases**:
+  - Kiểm tra phiên bản mới nhất trên GitHub (`LaiDaiVuong/CertMaster-app`) và so sánh trực tiếp với phiên bản đang cài.
+  - Khi bấm **Cập nhật**, hiện thông báo đóng ứng dụng & Office đang mở, sau đó tự tải xuống với **cửa sổ chỉ hiển thị thanh tiến độ** và tự cài đặt chế độ passive (`/P /UPDATE /R`) không cần chọn thêm hộp thoại nào, rồi tự mở lại ứng dụng.
+  - Loại bỏ hộp thoại chọn ngôn ngữ khi cài đặt/cập nhật (mặc định Tiếng Việt) và xử lý gỡ thuộc tính `Hidden/System` trên `certdata.pak` trước khi ghi đè.
+
+## Các phiên bản trước (v7.0.0)
 
 - **Nâng cấp bộ chấm điểm MOS Specialist 2019**:
   - Hỗ trợ giải mã và mở rộng **shared formula** cho toàn bộ các môn Excel (2019, 365, Expert, Expert 365).
