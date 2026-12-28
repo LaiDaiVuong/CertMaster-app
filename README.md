@@ -3,12 +3,12 @@
 # CertMaster — Gói Cài Đặt Chính Thức
 
 **Phần mềm ôn luyện và thi thử MOS (Microsoft Office Specialist)**  
-*Phiên bản hiện tại: **v7.4.2** · Windows 10 / 11 (64-bit)*
+*Phiên bản hiện tại: **v7.4.3** · Windows 10 / 11 (64-bit)*
 
 <br />
 
-<a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.2/CertMaster_7.4.2_x64-setup.exe">
-  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.4.2-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải trực tiếp CertMaster v7.4.2" height="44" />
+<a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.3/CertMaster_7.4.3_x64-setup.exe">
+  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.4.3-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải trực tiếp CertMaster v7.4.3" height="44" />
 </a>
 
 <br /><br />
@@ -23,7 +23,7 @@
 
 > [!IMPORTANT]
 > Kho lưu trữ này **chỉ dùng để phân phối bộ cài đặt** (không chứa mã nguồn).  
-> Vui lòng bấm nút **[Tải trực tiếp CertMaster_7.4.2_x64-setup.exe](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.2/CertMaster_7.4.2_x64-setup.exe)** ở trên (hoặc xem [trang Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)).
+> Vui lòng bấm nút **[Tải trực tiếp CertMaster_7.4.3_x64-setup.exe](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.3/CertMaster_7.4.3_x64-setup.exe)** ở trên (hoặc xem [trang Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)).
 
 ## Hình ảnh phần mềm
 
@@ -52,7 +52,7 @@
 
 ## Hướng dẫn cài đặt
 
-1. Bấm nút tải trực tiếp ở trên hoặc tải file **[`CertMaster_7.4.2_x64-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.2/CertMaster_7.4.2_x64-setup.exe)** (~628 MB).
+1. Bấm nút tải trực tiếp ở trên hoặc tải file **[`CertMaster_7.4.3_x64-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.3/CertMaster_7.4.3_x64-setup.exe)** (~628 MB).
 2. Chạy file cài đặt bằng quyền **Administrator** (chế độ cài cho toàn bộ máy).
 3. Bộ cài sẽ tự động:
    - Cài đặt ứng dụng **CertMaster** và tạo biểu tượng ngoài màn hình Desktop / Start Menu.
@@ -76,7 +76,11 @@
 | **MOS Expert 2019** | Word Expert 2019 · Excel Expert 2019 |
 | **MOS Expert 365** | Excel Expert 365 |
 
-## Có gì mới ở phiên bản v7.4.2?
+## Có gì mới ở phiên bản v7.4.3?
+
+- **Tinh gọn thêm cửa sổ `Summary`**: Bỏ tên thư mục trong ngoặc cạnh tiêu đề `Project X`, bỏ hai nhãn `Đang mở` và `! Đánh dấu` ở dòng xem trước câu hỏi để giao diện tối giản, dễ đọc hơn.
+
+## Các phiên bản trước (v7.4.2)
 
 - **Gọn hóa giao diện cửa sổ `Summary`**:
   - Mỗi **Project** hiển thị các câu hỏi theo **hàng ngang** dạng nút tròn (`1`, `2`, `3`, ...), đồng bộ với thanh câu hỏi khi làm bài (huy hiệu `!` tròn cam cho câu đã đánh dấu).
