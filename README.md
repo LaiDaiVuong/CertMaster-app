@@ -39,6 +39,9 @@
 ### Dịch song ngữ Anh – Việt offline ngay trong phần mềm
 ![Song ngữ offline](screenshots/03-song-ngu-offline.png)
 
+### Cửa sổ Summary (đánh dấu câu hỏi & chuyển nhanh bằng Go to)
+![Cửa sổ Summary](screenshots/07-summary.png)
+
 <table>
   <tr>
     <td align="center"><b>Hướng dẫn chi tiết từng bước</b></td>
