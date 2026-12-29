@@ -3,12 +3,12 @@
 # CertMaster — Gói Cài Đặt Chính Thức
 
 **Phần mềm ôn luyện và thi thử MOS (Microsoft Office Specialist)**  
-*Phiên bản hiện tại: **v7.4.4** · Windows 10 / 11 (64-bit)*
+*Phiên bản hiện tại: **v7.4.5** · Windows 10 / 11 (64-bit)*
 
 <br />
 
-<a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.4/CertMaster_7.4.4_x64-setup.exe">
-  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.4.4-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải trực tiếp CertMaster v7.4.4" height="44" />
+<a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.5/CertMaster_7.4.5_x64-setup.exe">
+  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.4.5-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải trực tiếp CertMaster v7.4.5" height="44" />
 </a>
 
 <br /><br />
@@ -23,7 +23,7 @@
 
 > [!IMPORTANT]
 > Kho lưu trữ này **chỉ dùng để phân phối bộ cài đặt** (không chứa mã nguồn).  
-> Vui lòng bấm nút **[Tải trực tiếp CertMaster_7.4.4_x64-setup.exe](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.4/CertMaster_7.4.4_x64-setup.exe)** ở trên (hoặc xem [trang Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)).
+> Vui lòng bấm nút **[Tải trực tiếp CertMaster_7.4.5_x64-setup.exe](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.5/CertMaster_7.4.5_x64-setup.exe)** ở trên (hoặc xem [trang Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)).
 
 ## Hình ảnh phần mềm
 
@@ -55,7 +55,7 @@
 
 ## Hướng dẫn cài đặt
 
-1. Bấm nút tải trực tiếp ở trên hoặc tải file **[`CertMaster_7.4.4_x64-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.4/CertMaster_7.4.4_x64-setup.exe)** (~628 MB).
+1. Bấm nút tải trực tiếp ở trên hoặc tải file **[`CertMaster_7.4.5_x64-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.5/CertMaster_7.4.5_x64-setup.exe)** (~628 MB).
 2. Chạy file cài đặt bằng quyền **Administrator** (chế độ cài cho toàn bộ máy).
 3. Bộ cài sẽ tự động:
    - Cài đặt ứng dụng **CertMaster** và tạo biểu tượng ngoài màn hình Desktop / Start Menu.
@@ -79,7 +79,14 @@
 | **MOS Expert 2019** | Word Expert 2019 · Excel Expert 2019 |
 | **MOS Expert 365** | Excel Expert 365 |
 
-## Có gì mới ở phiên bản v7.4.4?
+## Có gì mới ở phiên bản v7.4.5?
+
+- **Rà soát & nâng cấp toàn diện bộ chấm điểm MOS (2019, 365 và Expert):**
+  - **MOS Specialist 2019** (`Word`, `Excel`, `PowerPoint`): sửa SmartArt, Table AutoFilter/Total Row, Chart Data Table/Colors, thứ tự slide thực tế, transition, alignment và loại bỏ 20 false-positive từ bộ Python cũ.
+  - **MOS Specialist 365** (`Word`, `Excel`, `PowerPoint`): phân tích XML chặt chẽ bằng `roxmltree`, xử lý tách run, comment, border, Decorative, video loop, AutoFilter, Freeze Panes, Hyperlink và sửa lỗi nhóm Freeform ở *PowerPoint 365 — Đề 3, Project 1, Câu 7*.
+  - **MOS Expert 2019 & 365** (`Word Expert`, `Excel Expert`, `Excel Expert 365`): bổ sung bộ giải nén **CFB/MS-OVBA** chuẩn đọc trực tiếp thân macro VBA (không dò raw byte nén), sửa sai chỉ số cột (`Registration Deadline`, `Royal Due`, `Status`), sửa PivotTable/PivotCache/Slicer/Calculated Field/Histogram/Funnel, xử lý dấu `$` trong `lessThan`/`FILTER`/`MAXIFS`/lookup, sửa Quick Part `<w:behaviors><w:behavior w:val="p"/>`, tách trường `XE`/`SAVEDATE`/`FILENAME`/`INDEX` đa run và siết chặt kiểm tra màu RGB/Theme/DataBar/IconSet.
+
+## Các phiên bản trước (v7.4.4)
 
 - **Chuẩn hóa dữ liệu câu hỏi, hướng dẫn & bản dịch song ngữ**:
   - Bổ sung tên file còn thiếu (`Female fashion.obj` ở *PowerPoint 2019 — Đề 5, Project 4, Câu 1*).
