@@ -7,17 +7,10 @@
 
 <br />
 
-<a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.1/CertMaster_7.5.1_x64-setup.exe">
-  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.5.1_(BẢN_NHẸ_~3.2_MB)-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải bản nhẹ CertMaster v7.5.1" height="44" />
-</a>
-
-<br /><br />
-
-<a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.1/CertMaster_7.5.1_x64-full-setup.exe">
-  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.5.1_(BẢN_ĐẦY_ĐỦ_~628_MB)-WINDOWS_64--BIT-16A34A?style=for-the-badge&logo=windows&logoColor=white" alt="Tải bản đầy đủ CertMaster v7.5.1" height="44" />
-</a>
-
-<br /><br />
+<p align="center">
+  <a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.1/CertMaster_7.5.1_x64-setup.exe"><img src="screenshots/btn-download-lite.svg" alt="Tải bản nhẹ CertMaster v7.5.1" width="540" height="44" /></a><br />
+  <a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.1/CertMaster_7.5.1_x64-full-setup.exe"><img src="screenshots/btn-download-full.svg" alt="Tải bản đầy đủ CertMaster v7.5.1" width="540" height="44" /></a>
+</p>
 
 [![Latest Release](https://img.shields.io/github/v/release/LaiDaiVuong/CertMaster-app?style=flat-square&label=Phiên_bản&color=16A34A)](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/LaiDaiVuong/CertMaster-app/total?style=flat-square&label=Lượt_tải&color=0EA5E9)](https://github.com/LaiDaiVuong/CertMaster-app/releases)
