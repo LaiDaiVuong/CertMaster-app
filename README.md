@@ -3,13 +3,19 @@
 # CertMaster — Gói Cài Đặt Chính Thức
 
 **Phần mềm ôn luyện và thi thử MOS (Microsoft Office Specialist)**  
-*Phiên bản hiện tại: **v7.4.7** · Windows 10 / 11 (64-bit)*
+*Phiên bản hiện tại: **v7.5.0** · Windows 10 / 11 (64-bit)*
 
 <br />
 
-<a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.7/CertMaster_7.4.7_x64-setup.exe">
-  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.4.7-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải trực tiếp CertMaster v7.4.7" height="44" />
+<a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-setup.exe">
+  <img src="https://img.shields.io/badge/⬇_TẢI_CERTMASTER_v7.5.0_(BẢN_NHẸ_~3.2_MB)-WINDOWS_64--BIT-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Tải bản nhẹ CertMaster v7.5.0" height="44" />
 </a>
+
+<br />
+
+<sub>
+  Cài mới offline / phòng máy? <a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-full-setup.exe"><strong>Tải bản Full Offline (~628 MB — kèm sẵn đề thi &amp; tài nguyên C:\CertMaster)</strong></a>
+</sub>
 
 <br /><br />
 
@@ -23,7 +29,7 @@
 
 > [!IMPORTANT]
 > Kho lưu trữ này **chỉ dùng để phân phối bộ cài đặt** (không chứa mã nguồn).  
-> Vui lòng bấm nút **[Tải trực tiếp CertMaster_7.4.7_x64-setup.exe](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.7/CertMaster_7.4.7_x64-setup.exe)** ở trên (hoặc xem [trang Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)).
+> Vui lòng bấm nút **[Tải bản nhẹ CertMaster_7.5.0_x64-setup.exe (~3.2 MB)](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-setup.exe)** ở trên để cập nhật nhanh, hoặc tải **[Bản Full Offline (~628 MB)](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-full-setup.exe)** ngay bên dưới (hoặc xem [trang Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)).
 
 ## Hình ảnh phần mềm
 
@@ -55,7 +61,9 @@
 
 ## Hướng dẫn cài đặt
 
-1. Bấm nút tải trực tiếp ở trên hoặc tải file **[`CertMaster_7.4.7_x64-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.4.7/CertMaster_7.4.7_x64-setup.exe)** (~628 MB).
+1. Chọn bản phù hợp:
+   - **Bản nhẹ (mặc định — `~3.2 MB`):** [`CertMaster_7.5.0_x64-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-setup.exe) — dùng cho máy đã cài sẵn (tự cập nhật nhanh) hoặc cài mới sẽ tự tải gói dữ liệu đề thi + `C:\CertMaster` ở lần mở đầu tiên.
+   - **Bản Full Offline (`~628 MB`):** [`CertMaster_7.5.0_x64-full-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-full-setup.exe) — nhúng sẵn toàn bộ dữ liệu đề thi, cài xong có ngay tài nguyên trong **`C:\CertMaster`**.
 2. Chạy file cài đặt bằng quyền **Administrator** (chế độ cài cho toàn bộ máy).
 3. Bộ cài sẽ tự động:
    - Cài đặt ứng dụng **CertMaster** và tạo biểu tượng ngoài màn hình Desktop / Start Menu.
@@ -79,7 +87,15 @@
 | **MOS Expert 2019** | Word Expert 2019 · Excel Expert 2019 |
 | **MOS Expert 365** | Excel Expert 365 |
 
-## Có gì mới ở phiên bản v7.4.7?
+## Có gì mới ở phiên bản v7.5.0?
+
+- **Cập nhật tách rời App (~3.2 MB) & `certdata.pak` (Cách 1) + xác minh SHA-256** (tự làm mới `Work/` & cài lại `C:\CertMaster` khi dữ liệu đổi; kèm bản **Full Offline** bên dưới nút tải mặc định).
+- **Trải nghiệm làm bài:** hiển thị **Đạt / Chưa đạt** trên dãy nút `1..N` và trong `Summary` (thêm bộ lọc `Chưa đạt`), **tự lưu nháp & tiếp tục bài làm dở (`Resume`)**, phím tắt (`←/→`, `F`, `H`, `Ctrl+Enter`) và nút **Mở thư mục `C:\CertMaster`**.
+- **Lịch sử & tiến độ học viên + `Pre-flight check`:** lưu lịch sử nộp bài, badge tiến độ & điểm cao nhất trên từng môn/đề, kiểm tra Office & tài nguyên trước khi mở đề.
+- **Quản trị Admin & tài khoản:** thêm **Đổi mật khẩu** cho học viên, tab **Thông báo (CRUD)**, tab **Điểm thi**, lọc `Sắp hết hạn (≤ 5 ngày)` / `Đã hết hạn`, và nút **Xuất CSV**.
+- **Hoàn thiện chấm điểm App-level & dọn dẹp:** bật kiểm tra **Windows Registry thật** cho *Albanian editing language* (`sq-AL`) & *macro `VBAWarnings`* (`Excel=4`, `Word=3`); dọn `Word_365/de_4/project_5/project_5.docx` (`Heading2`); cập nhật **`© 2025 – 2027 Certmaster by Lại Đại Vương`**.
+
+## Các phiên bản trước (v7.4.7)
 
 - **Tách riêng nhóm MOS Expert trên trang chủ**:
   - Chia mục **MOS Expert** thành 2 phần riêng biệt: **MOS Expert 2019** (tím) và **MOS Expert 365** (chàm), giúp phân biệt trực quan giữa các môn Expert 2019 (`Word_Exp`, `Excel_Exp`) và Expert 365 (`Excel_Exp365`).
