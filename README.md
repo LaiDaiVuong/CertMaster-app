@@ -3,13 +3,13 @@
 # CertMaster — Gói Cài Đặt Chính Thức
 
 **Phần mềm ôn luyện và thi thử MOS (Microsoft Office Specialist)**  
-*Phiên bản hiện tại: **v7.5.2** · Windows 10 / 11 (64-bit)*
+*Phiên bản hiện tại: **v7.5.3** · Windows 10 / 11 (64-bit)*
 
 <br />
 
 <p align="center">
-  <a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.2/CertMaster_7.5.2_x64-setup.exe"><img src="screenshots/btn-download-lite.svg" alt="Tải bản nhẹ CertMaster v7.5.2" width="540" height="44" /></a><br />
-  <a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.2/CertMaster_7.5.2_x64-full-setup.exe"><img src="screenshots/btn-download-full.svg" alt="Tải bản đầy đủ CertMaster v7.5.2" width="540" height="44" /></a>
+  <a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.3/CertMaster_7.5.3_x64-setup.exe"><img src="screenshots/btn-download-lite.svg" alt="Tải bản nhẹ CertMaster v7.5.3" width="540" height="44" /></a><br />
+  <a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.3/CertMaster_7.5.3_x64-full-setup.exe"><img src="screenshots/btn-download-full.svg" alt="Tải bản đầy đủ CertMaster v7.5.3" width="540" height="44" /></a>
 </p>
 
 [![Latest Release](https://img.shields.io/github/v/release/LaiDaiVuong/CertMaster-app?style=flat-square&label=Phiên_bản&color=16A34A)](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)
@@ -22,7 +22,7 @@
 
 > [!IMPORTANT]
 > Kho lưu trữ này **chỉ dùng để phân phối bộ cài đặt** (không chứa mã nguồn).  
-> Vui lòng bấm nút **[Tải bản nhẹ CertMaster_7.5.2_x64-setup.exe (~3.2 MB)](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.2/CertMaster_7.5.2_x64-setup.exe)** ở trên để cập nhật nhanh, hoặc tải **[Bản đầy đủ (~628 MB)](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.2/CertMaster_7.5.2_x64-full-setup.exe)** ngay bên dưới (hoặc xem [trang Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)).
+> Vui lòng bấm nút **[Tải bản nhẹ CertMaster_7.5.3_x64-setup.exe (~3.2 MB)](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.3/CertMaster_7.5.3_x64-setup.exe)** ở trên để cập nhật nhanh, hoặc tải **[Bản đầy đủ (~628 MB)](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.3/CertMaster_7.5.3_x64-full-setup.exe)** ngay bên dưới (hoặc xem [trang Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)).
 
 ## Hình ảnh phần mềm
 
@@ -55,8 +55,8 @@
 ## Hướng dẫn cài đặt
 
 1. Chọn bản phù hợp:
-   - **Bản nhẹ (mặc định — `~3.2 MB`):** [`CertMaster_7.5.2_x64-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.2/CertMaster_7.5.2_x64-setup.exe) — dùng cho máy đã cài sẵn hoặc cài mới (sau khi đăng nhập chỉ cần bấm vào môn muốn học để tải riêng tài nguyên của môn đó).
-   - **Bản đầy đủ (`~628 MB`):** [`CertMaster_7.5.2_x64-full-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.2/CertMaster_7.5.2_x64-full-setup.exe) — nhúng sẵn toàn bộ dữ liệu đề thi, cài xong có ngay tài nguyên trong **`C:\CertMaster`**.
+   - **Bản nhẹ (mặc định — `~3.2 MB`):** [`CertMaster_7.5.3_x64-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.3/CertMaster_7.5.3_x64-setup.exe) — dùng cho máy đã cài sẵn hoặc cài mới (sau khi đăng nhập chỉ cần bấm vào môn muốn học để tải riêng tài nguyên của môn đó).
+   - **Bản đầy đủ (`~628 MB`):** [`CertMaster_7.5.3_x64-full-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.3/CertMaster_7.5.3_x64-full-setup.exe) — nhúng sẵn toàn bộ dữ liệu đề thi, cài xong có ngay tài nguyên trong **`C:\CertMaster`**.
 2. Chạy file cài đặt bằng quyền **Administrator** (chế độ cài cho toàn bộ máy).
 3. Bộ cài sẽ tự động:
    - Cài đặt ứng dụng **CertMaster** và tạo biểu tượng ngoài màn hình Desktop / Start Menu.
@@ -80,14 +80,18 @@
 | **MOS Expert 2019** | Word Expert 2019 · Excel Expert 2019 |
 | **MOS Expert 365** | Excel Expert 365 |
 
-## Có gì mới ở phiên bản v7.5.2?
+## Có gì mới ở phiên bản v7.5.3?
+
+- Chuẩn hóa viết hoa **`CertMaster`** trong dòng bản quyền `© 2025 – 2027 CertMaster v7.5.3 by Lại Đại Vương` (góc dưới bên trái màn hình chính, màn hình đăng nhập, popup thông báo và thông tin cài đặt Windows).
+
+## Các phiên bản trước (v7.5.2)
 
 - **Chia gói tài nguyên riêng theo từng môn** (bản nhẹ):
   - Sau khi đăng nhập, luôn hiển thị đầy đủ các thẻ môn học thuộc tài khoản.
   - Môn chưa có trên máy sẽ **làm mờ nhẹ** kèm **nút Tải (chỉ có icon)**; bấm chuột vào là tự tải riêng tài nguyên của môn đó (Excel chỉ **`~1.8 – 6 MB`**).
   - Trong lúc tải, nút icon chuyển thành **vòng tròn tiến độ hiển thị `%`** ngay bên trong — gọn gàng, không hiện thêm thông tin dư thừa.
   - Tự động giải nén đúng tệp `tai_nguyen` của môn vào `C:\CertMaster` và thư mục người dùng.
-- **Bản quyền kèm phiên bản ở góc dưới bên trái:** chuyển `© 2025 – 2027 Certmaster v7.5.2 by Lại Đại Vương` từ header xuống góc dưới bên trái màn hình chính.
+- **Bản quyền kèm phiên bản ở góc dưới bên trái:** chuyển `© 2025 – 2027 CertMaster v7.5.2 by Lại Đại Vương` từ header xuống góc dưới bên trái màn hình chính.
 - **Tương thích ngược hoàn toàn** với bản Full (`certdata.pak` có sẵn → mọi môn sáng bình thường).
 
 ## Các phiên bản trước (v7.5.1)
