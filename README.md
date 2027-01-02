@@ -14,7 +14,7 @@
 <br />
 
 <sub>
-  Cài mới offline / phòng máy? <a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-full-setup.exe"><strong>Tải bản Full Offline (~628 MB — kèm sẵn đề thi &amp; tài nguyên C:\CertMaster)</strong></a>
+  Cài mới lần đầu / phòng máy? <a href="https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-full-setup.exe"><strong>Tải bản Full (~628 MB — kèm sẵn đề thi &amp; tài nguyên C:\CertMaster)</strong></a>
 </sub>
 
 <br /><br />
@@ -29,7 +29,7 @@
 
 > [!IMPORTANT]
 > Kho lưu trữ này **chỉ dùng để phân phối bộ cài đặt** (không chứa mã nguồn).  
-> Vui lòng bấm nút **[Tải bản nhẹ CertMaster_7.5.0_x64-setup.exe (~3.2 MB)](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-setup.exe)** ở trên để cập nhật nhanh, hoặc tải **[Bản Full Offline (~628 MB)](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-full-setup.exe)** ngay bên dưới (hoặc xem [trang Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)).
+> Vui lòng bấm nút **[Tải bản nhẹ CertMaster_7.5.0_x64-setup.exe (~3.2 MB)](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-setup.exe)** ở trên để cập nhật nhanh, hoặc tải **[Bản Full (~628 MB)](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-full-setup.exe)** ngay bên dưới (hoặc xem [trang Releases](https://github.com/LaiDaiVuong/CertMaster-app/releases/latest)).
 
 ## Hình ảnh phần mềm
 
@@ -63,7 +63,7 @@
 
 1. Chọn bản phù hợp:
    - **Bản nhẹ (mặc định — `~3.2 MB`):** [`CertMaster_7.5.0_x64-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-setup.exe) — dùng cho máy đã cài sẵn (tự cập nhật nhanh) hoặc cài mới sẽ tự tải gói dữ liệu đề thi + `C:\CertMaster` ở lần mở đầu tiên.
-   - **Bản Full Offline (`~628 MB`):** [`CertMaster_7.5.0_x64-full-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-full-setup.exe) — nhúng sẵn toàn bộ dữ liệu đề thi, cài xong có ngay tài nguyên trong **`C:\CertMaster`**.
+   - **Bản Full (`~628 MB`):** [`CertMaster_7.5.0_x64-full-setup.exe`](https://github.com/LaiDaiVuong/CertMaster-app/releases/download/v7.5.0/CertMaster_7.5.0_x64-full-setup.exe) — nhúng sẵn toàn bộ dữ liệu đề thi, cài xong có ngay tài nguyên trong **`C:\CertMaster`**.
 2. Chạy file cài đặt bằng quyền **Administrator** (chế độ cài cho toàn bộ máy).
 3. Bộ cài sẽ tự động:
    - Cài đặt ứng dụng **CertMaster** và tạo biểu tượng ngoài màn hình Desktop / Start Menu.
@@ -89,7 +89,7 @@
 
 ## Có gì mới ở phiên bản v7.5.0?
 
-- **Cập nhật tách rời App (~3.2 MB) & `certdata.pak` (Cách 1) + xác minh SHA-256** (tự làm mới `Work/` & cài lại `C:\CertMaster` khi dữ liệu đổi; kèm bản **Full Offline** bên dưới nút tải mặc định).
+- **Cập nhật tách rời App (~3.2 MB) & `certdata.pak` (Cách 1) + xác minh SHA-256** (tự làm mới `Work/` & cài lại `C:\CertMaster` khi dữ liệu đổi; kèm bản **Full** bên dưới nút tải mặc định).
 - **Trải nghiệm làm bài:** hiển thị **Đạt / Chưa đạt** trên dãy nút `1..N` và trong `Summary` (thêm bộ lọc `Chưa đạt`), **tự lưu nháp & tiếp tục bài làm dở (`Resume`)**, phím tắt (`←/→`, `F`, `H`, `Ctrl+Enter`) và nút **Mở thư mục `C:\CertMaster`**.
 - **Lịch sử & tiến độ học viên + `Pre-flight check`:** lưu lịch sử nộp bài, badge tiến độ & điểm cao nhất trên từng môn/đề, kiểm tra Office & tài nguyên trước khi mở đề.
 - **Quản trị Admin & tài khoản:** thêm **Đổi mật khẩu** cho học viên, tab **Thông báo (CRUD)**, tab **Điểm thi**, lọc `Sắp hết hạn (≤ 5 ngày)` / `Đã hết hạn`, và nút **Xuất CSV**.
